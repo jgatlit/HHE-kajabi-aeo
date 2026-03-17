@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "seo-aeo-pipeline": {
+      "command": "npx",
+      "args": ["-y", "mcp-remote@latest", "https://hhe-kajabi.chem.dev/seo-aeo/mcp"]
+    }
+  }
+}
